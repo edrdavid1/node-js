@@ -6,6 +6,7 @@
     "start": "ts-node ./src/index.ts",
     "server": "ts-node ./src/http-server.ts",
     "express:1": "ts-node ./src/express-1/server.ts",
+    "express:2": "ts-node ./src/express-2/server.ts",
     "test": "jest --runInBand"
   },
   "devDependencies": {
